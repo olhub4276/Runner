@@ -1,0 +1,16 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Cc]aptures/
+/Logs/
+/UserSettings/
+/.plastic/
+
+# Visual Studio / Rider / VS Code cache
+.vs/
+.idea/
+*.sln
+*.csproj
+*.unityproj
